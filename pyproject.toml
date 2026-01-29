@@ -1,0 +1,14 @@
+[project]
+name = "price-hunt-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "litellm>=1.81.5",
+    "openai>=2.16.0",
+    "pandas>=3.0.0",
+    "peft>=0.18.1",
+    "pytz>=2025.2",
+    "requests>=2.32.5",
+]
