@@ -8,3 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+# Vector database (local)
+vectorstore/
+# PyTorch model weights
+*.pth
+*.pt
